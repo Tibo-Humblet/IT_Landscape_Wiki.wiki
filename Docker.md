@@ -8,15 +8,6 @@ Met de functies die Docker heeft moet je vooral niet denken dat Docker een VM (v
 
 # 2. Hoe werkt Docker
 
-Containers
-   - Docker maakt gebruikt van **containers**. in deze containers zit de applicatie die je gaat runnen.
-Een containers is een soort van eigen werkomgeving. Dit betekend dus dat een container geen gebruik maakt van de files of programs op je host machine.
-de software die je nodig hebt zit mee in de containers. 
 
-Dockerfile
-   - Een Dockerfile is een file die je in jouw applicatie moet zetten. In de file schrijf je de instructies die nodig zijn om jouw applicatie te kunnen runnen. Aan de hand van deze file word er dan een Docker image van je applicatie gemaakt.
-
-Docker Images
-   - Een Docker image is 
 
 
