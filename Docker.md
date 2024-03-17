@@ -8,7 +8,7 @@ Met de functies die Docker heeft moet je vooral niet denken dat Docker een VM (v
 
 # Hoe werkt Docker
 
-1. Containers
-* Docker maakt gebruikt van **containers**. in deze containers zit de applicatie die je gaat runnen.
+## 1. Containers
+Docker maakt gebruikt van **containers**. in deze containers zit de applicatie die je gaat runnen.
 Een containers is een soort van eigen werkomgeving. Dit betekend dus dat een container geen gebruik maakt van de files of programs op je host machine.
 
