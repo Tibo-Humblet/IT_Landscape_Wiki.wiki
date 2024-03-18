@@ -8,10 +8,13 @@ Met de functies die Docker heeft moet je vooral niet denken dat Docker een VM (v
 
 # 2. Hoe werkt Docker
 
-Docker werkt aan de hand van 3 simpele zaken:
-- hjkjl
-   - hjkjjjnl
+Docker werkt aan de hand van 3 simpele principes: 
+- Dockerfile
+- Images
+- Containers
 
+
+ 
 
 
 
