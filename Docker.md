@@ -35,7 +35,33 @@ Nu we onze containers kunnen connecteren en onze applicatie kunt. Moeten we ook 
 Nu dat je weet hoe Docker werkt zo het ook handig kunnen zijn voor je applicaties te delen met anderen. Hiervoor heeft Docker ook een oplossing.
 Namelijk Docker Hub. Hiermee kun je je Images publiceren dat ze voor elke gebruiker beschikbaar zijn. En via de containers is het dan heel gemakkelijk voor anderen voor de applicatie te runnen.
 
-# 3. Tutorial
+# 3. Docker Commands
+
+Met Docker kan je alles doen via commandos hier zijn al heel wat die je zeker gaat moeten gebruiken. maar als je zeker wilt zijn dat alles goed gaat en alles wat je aan het typen bent en uitvoeren bent gewerkt heeft. Is er altijd de Docker Desktop. in de applicatie kan je al jouw images en containers zien, starten, stoppen, volumes maken en netwerken maken. hier zijn alvast wat commandos opgelijst.
+
+1. **Docker run**
+   - Hiermee kun je van een image een container maken. 
+     > `docker run IMAGE NAME`
+
+2. **Docker stop** 
+   - Hiermee stop je de container
+     > `docker stop`
+
+3. **Docker ps**
+   - Hiermee krijg je een lijst van al de containers die runnen.
+     > `docker ps --all`
+
+4. **Docker netwerk**
+   - Je krijgt een lijst van al je gemaakte netwerken.
+     > `docker network ls`
+   - Om een netwerk te maken.
+     > `docker network create CHOOSE_NAME`
+
+5. **Docker volume**
+   - om een volume aan te maken.
+     > `docker volume create CHOOSE_NAME`
+
+ 
 
 
 
