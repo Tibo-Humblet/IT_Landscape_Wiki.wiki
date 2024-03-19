@@ -35,7 +35,9 @@ Nu we onze containers kunnen connecteren en onze applicatie kunt. Moeten we ook 
 Nu dat je weet hoe Docker werkt zo het ook handig kunnen zijn voor je applicaties te delen met anderen. Hiervoor heeft Docker ook een oplossing.
 Namelijk Docker Hub. Hiermee kun je je Images publiceren dat ze voor elke gebruiker beschikbaar zijn. En via de containers is het dan heel gemakkelijk voor anderen voor de applicatie te runnen.
 
- 
+# 3. Tutorial
+
+
 
 
 
