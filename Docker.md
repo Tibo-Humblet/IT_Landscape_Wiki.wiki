@@ -2,17 +2,38 @@
 
 Docker is een software dat wordt gebruikt voor het maken en runnen van applicaties op een snelle en veilige manier.
 Ook is het gemakkelijk om met Docker jouw applicaties te delen met anderen, 
-Waardoor het gemakkelijk is om in team aan projecten te werken. Dit kom vooral omdat de software, code die je nodig hebt om je applicatie te runnen niet moet geïnstalleerd staan op je pc. 
+waardoor het gemakkelijk is om in team aan projecten te werken. Dit kom vooral omdat de software en code die je nodig hebt om je applicatie te runnen niet moet geïnstalleerd staan op je pc. 
 Docker runt in een eigen werkomgeving die zorgt dat je alle tools die je nodig heb aanwezig zijn.
 Met de functies die Docker heeft moet je vooral niet denken dat Docker een VM (virtual machine) is. Docker gebruikt namelijk nog altijd de operating system van de host machine. Docker kan je gebruiken aan de hand van een terminal of via de desktop app.
 
 # 2. Hoe werkt Docker
 
 Docker werkt aan de hand van 3 simpele principes: 
-- Dockerfile
-- Images
-- Containers
 
+1. Dockerfile
+   - De file wordt gebruikt om een image te maken van je applicatie. In de file staat een reeks van instructies die er voor zorgen dat de image alle services die nodig zijn mee worden gegeven. (bv node.js, PHP, operating systeem, juiste versie van software, database, ..).
+
+2. Images
+   - Een image is een template (blueprint) van de applicatie. De image zorgt ervoor dat alle tools aanwezig zijn om een container te maken en zorgt ervoor dat alle libraries aanwezig zijn voor dat je applicatie alles heeft om te runnen.
+
+3. Containers
+   - Een container is een omgeving die gemaakt wordt waarin je applicatie kan kunnen. De container is een geen virtuele machine, waardoor dat de container nog altijd je eigen host machine gebruikt, waaronder dus ook dezelfde operating system en componenten.
+
+Maar er is nog meer beschikbaar met Docker bv bij complexe applicaties kan het zijn dat je meerdere containers nodig hebt die samen moeten runnen. en dus moeten communiceren met elkaar. (bv als je applicatie een database nodig heeft.) één container bevat dan de applicatie en de andere een database. Maar hoe laat je dan de containers communiceren dit kan op verschillende manieren.
+
+1. Docker netwerk
+   - je kan een eigen netwerk aanmaken en dus dan meerdere containers laten connecteren op dat netwerk waardoor de containers via netwerk communiceren. dit is een goede oplossing maar niet de handigste omdat je dan elke container ook apart moet opstarten. 
+
+2. Docker compose
+   - Via compose is heb je geen netwerk nodig voor te communiceren met containers. Dit word gedaan door een composefile aan te maken deze file zorgt ervoor dat communiceren heel gemakkelijk is. Je moet dan ook niet elke container apart opstarten. De containers worden dan met een commando allemaal samen opgestart via de file.
+
+Nu we onze containers kunnen connecteren en onze applicatie kunt. Moeten we ook onze data ergens opslaan. zodat als je applicatie update en een nieuwe image maakt je data niet verloren gaat. Dit kan via Docker volume.
+
+- Docker Volume
+   - Met volumes kan je data van containers opslaan en delen met elke container. deze data word lokaal opgeslagen op je hard drive. 
+
+Nu dat je weet hoe Docker werkt zo het ook handig kunnen zijn voor je applicaties te delen met anderen. Hiervoor heeft Docker ook een oplossing.
+Namelijk Docker Hub. Hiermee kun je je Images publiceren dat ze voor elke gebruiker beschikbaar zijn. En via de containers is het dan heel gemakkelijk voor anderen voor de applicatie te runnen.
 
  
 
