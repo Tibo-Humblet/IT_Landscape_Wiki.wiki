@@ -17,7 +17,7 @@ Docker werkt aan de hand van 3 simpele principes:
    - Een image is een template (blueprint) van de applicatie. De image zorgt ervoor dat alle tools aanwezig zijn om een container te maken en zorgt ervoor dat alle libraries aanwezig zijn voor dat je applicatie alles heeft om te runnen.
 
 3. Containers
-   - Een container is een omgeving die gemaakt wordt waarin je applicatie kan kunnen. De container is een geen virtuele machine, waardoor dat de container nog altijd je eigen host machine gebruikt, waaronder dus ook dezelfde operating system en componenten.
+   - Een container is een omgeving die gemaakt wordt waarin je applicatie kan runnen. De container is een geen virtuele machine, waardoor dat de container nog altijd je eigen host machine gebruikt, waaronder dus ook dezelfde operating system en componenten.
 
 Maar er is nog meer beschikbaar met Docker bv bij complexe applicaties kan het zijn dat je meerdere containers nodig hebt die samen moeten runnen. en dus moeten communiceren met elkaar. (bv als je applicatie een database nodig heeft.) één container bevat dan de applicatie en de andere een database. Maar hoe laat je dan de containers communiceren dit kan op verschillende manieren.
 
