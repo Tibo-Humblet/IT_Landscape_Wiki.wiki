@@ -12,3 +12,56 @@ Voor het opstarten van de De Docker container heb ik 2 images van Docker gebruik
    - Voor de Joomla applicatie zelf.
 - Mysql image
    - Voor de database van de CMS.
+
+**Opstarten CMS**
+
+1. Image pullen van Joomla
+   - `docker pull joomla`
+
+2. Image pullen van mysql
+   - `docker pull mysql`
+
+3. Netwerk maken 
+   - `docker network create joomlaNetwork`
+
+4. Volume maken voor het opslaan van de database data.
+   - `docker volume create mysqlJoomlaData`
+
+5. Opstarten van de container met het gebruik van het gemaakte netwerk en sql data volume. 
+   - container naam: joomladb
+   - volume locatie: mysqlJoomlaData:/var/lib/mysql
+   - netwerk: joomlaNetwork
+   - database ROOT wachtwoord: tibo1234
+   - database account name: joomla
+   - database account wachtwoord: tibo1234
+   - database name: joomla
+   - `docker run -d --name joomladb  -v mysqlJooml
+aData:/var/lib/mysql --network joomlaNetwork -e "MYSQL_ROOT_PASSWORD=tibo1234" -e MYSQL_USER=joomla -e "MYSQL_PASSWORD=tibo1234" -e "MYSQL_DATABASE=joomla" mysql`
+
+6. volume maken voor de data op te slaan van Joomla
+   - `docker volume create joomlaData`
+
+7. opstarten van joomla container met het gemaakte netwerk en joomla data volume
+   - container naam: joomla
+   - gestart op poort: 80:80
+   - locatie van volume: joomlaData:/var/www/html
+   - netwerk: joomlaNetwerk
+   - host van de database: joomladb (containernaam van de database)
+   - database user: joomla
+   - database wachtwoord: tibo1234
+   - `docker run -d --name joomla -p 80:80 -v joomlaData:/var/www/html --network joomlaNetwork -e JOOMLA_DB_HOST=joomladb -e JOOMLA_DB_USER=joomla -e JOOMLA_DB_PASSWORD=tibo1234
+ joomla`
+
+8. open je localhost en ga naar poort 80:80
+   - maak een joomla account aan.
+   - inloggen van database.
+
+9. stoppen van containers 
+   - `docker container stop joomla`
+   - `docker container stop joomladb`
+
+10. terug starten van containers
+    - `docker container start joomla`
+    - `docker container start joomladb`
+
+
