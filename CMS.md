@@ -63,4 +63,15 @@ Voor het opstarten van de De Docker container heb ik 2 images van Docker gebruik
     - `docker container start joomla`
     - `docker container start joomladb`
 
+# Joomla Application 
+
+Start je joomla en mysql container op in docker en ga naar je localhost. Als PORT gebruik je de poort dat staat lang je joomla container. op je gaat gewoon op de app en start via daar de localhost op.
+
+1. Website aanmaken
+   - Vul de naam in van je website. Druk dan op aanmaken  (THtech)
+   - Voor de supergebruiker voor je je echte naam in (Tibo Humblet)
+   - Vul dan je username in (TH)
+   - Kies dan een wachtwoord (tibo1234)
+   - Vul dan je email in (tibo.humblet@student.ucll.be)
+   - Druk dan op database verbinding instellen.
 
