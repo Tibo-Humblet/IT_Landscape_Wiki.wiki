@@ -35,8 +35,7 @@ Voor het opstarten van de De Docker container heb ik 2 images van Docker gebruik
    - database account name: joomla
    - database account wachtwoord: tibo1234
    - database name: joomla
-   - `docker run -d --name joomladb  -v mysqlJooml
-aData:/var/lib/mysql --network joomlaNetwork -e "MYSQL_ROOT_PASSWORD=tibo1234" -e MYSQL_USER=joomla -e "MYSQL_PASSWORD=tibo1234" -e "MYSQL_DATABASE=joomla" mysql`
+   - `docker run -d --name joomladb  -v mysqlJoomlaData:/var/lib/mysql --network joomlaNetwork -e "MYSQL_ROOT_PASSWORD=tibo1234" -e MYSQL_USER=joomla -e "MYSQL_PASSWORD=tibo1234" -e "MYSQL_DATABASE=joomla" mysql`
 
 6. volume maken voor de data op te slaan van Joomla
    - `docker volume create joomlaData`
