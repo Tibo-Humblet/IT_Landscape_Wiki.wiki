@@ -71,7 +71,15 @@ Start je joomla en mysql container op in docker en ga naar je localhost. Als POR
    - Vul de naam in van je website. Druk dan op aanmaken  (THtech)
    - Voor de supergebruiker voor je je echte naam in (Tibo Humblet)
    - Vul dan je username in (TH)
-   - Kies dan een wachtwoord (tibo1234)
+   - Kies dan een wachtwoord (OpdrachtITLandscape)
    - Vul dan je email in (tibo.humblet@student.ucll.be)
    - Druk dan op database verbinding instellen.
+   - Selecteer het database type (MySQLi)
+   - Vul de hostnaam in (joomladb)
+   - Vul de gebruikersnaam in (joomla)
+   - Vul Het wachtwoord van MySql (tibo1234)
+   - Vul de database naam in (joomla)
+
+Als alles correct is ingevuld gaat joomla alles installeren en dan krijg je het start scherm. Voor je website te openen of te beheren.
+
 
