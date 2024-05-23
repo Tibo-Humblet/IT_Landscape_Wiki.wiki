@@ -63,7 +63,7 @@ Voor het opstarten van de De Docker container heb ik 2 images van Docker gebruik
     - `docker container start joomla`
     - `docker container start joomladb`
 
-# Joomla Application 
+# 3. Joomla Application 
 
 Start je joomla en mysql container op in docker en ga naar je localhost. Als PORT gebruik je de poort dat staat lang je joomla container. op je gaat gewoon op de app en start via daar de localhost op.
 
