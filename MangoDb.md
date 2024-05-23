@@ -20,7 +20,12 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
       ![Screenshot 2024-05-23 220558](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/960e3221-6870-4231-ac95-414cfa0c3956)
 
       - Wat is Wat
-
+         - version: De naam zegt het zelf de versie.
+         - SERVECES: Hier in komt alle data terecht die je nodig heb voor de containers te maken.
+         - MONGO: Hier in komt de info voor de Mongodb container.
+         - IMAGE: De naam van de image en de versie die je wilt pullen.
+         - ports: De port waarop de database gaat runnen.
+         - 
 
 
 
