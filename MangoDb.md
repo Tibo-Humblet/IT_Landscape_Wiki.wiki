@@ -4,4 +4,4 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
 
 # 2. Hoe start je een MongoDb database in Docker.
 
-    - **Tip** 
+    - tip
