@@ -4,4 +4,4 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
 
 # 2. Hoe start je een MongoDb database in Docker.
 
-   - **Tip!** Voor het opzetten/beheren van de database kan het handig zijn voor ook gebruik te maken van Mongo Express. Dit maakt het meer user freindly voor te gebruiken.
+   - **Tip!** Voor het opzetten/beheren van de database kan het handig zijn voor ook gebruik te maken van Mongo Express. Dit maakt het meer user friendly voor de database te managen.
