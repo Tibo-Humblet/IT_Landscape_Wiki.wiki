@@ -38,6 +38,11 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
       - als eerst ga je een terminal openen. dit kan via vscode of gewoon een terminal via de pc zelf.
       - navigeer naar de folder waar je docker compose file in zit. (via de terminal kan dat via cd FOLDER_NAME).
       - Dan ga je de file runnen met een commando van Docker. `docker-compose up`.
+      - Als alles goed gaat, Dan ga je alle images pullen en gaan de volumes en de containers aangemaakt worden in docker. Ook gaat dit dan de containers automatisch gaan opstarten. 
+      - Als er toch fouten zijn, en kan je het niet kunnen. Kijk dan goed alles na in de file. Ook kijken of alle spaties goed zijn. want dit kan ook voor problemen zorgen. 
+      - Als je dan in de Docker app gaat kijken ga je zien dat je 2 containers aan het runnen zijn. Ook als je bij volumes gaat kijken ga je zien dat er een volume is aangemaakt voor MongoDb. Waar al je data word opgeslaan.
+
+   5. De database beheren.
 
 
 
