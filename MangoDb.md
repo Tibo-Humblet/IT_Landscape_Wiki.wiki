@@ -16,8 +16,8 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
       - In de file komt de code voor het aanmaken van de twee containers, (mongoDb, Mongo Express). En voor het opzetten van de database, (zoals te login gegevens en de versie van mongo, ook op welke ports het gaat kunnen op je localhost, etc).
 
    3. Gegevens voor in de comopse file.
-      -  
-![Screenshot 2024-05-23 220558](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/960e3221-6870-4231-ac95-414cfa0c3956)
+
+   ![Screenshot 2024-05-23 220558](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/960e3221-6870-4231-ac95-414cfa0c3956)
 
 
 
