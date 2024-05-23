@@ -33,11 +33,11 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
          - ME_CONFIG_BASICAUTH_USERNAME: De username die je wilt instellen voor in te loggen tot je database.
          - ME_CONFIG_BASICAUTH_PASSWORD: Het passwoord die je wilt gebruiken voor in te loggen.
 
-      - De Docker compose file runnen.
-         - De volgende stap is de file runnen. 
-         - als eerst ga je een terminal openen. dit kan via vscode of gewoon een terminal via de pc zelf.
-         - navigeer naar de folder waar je docker compose file in zit. (via de terminal kan dat via cd FOLDER_NAME).
-         - Dan ga je de file runnen met een commando van Docker. `docker-compose up`.
+   4. De Docker compose file runnen.
+      - De volgende stap is de file runnen. 
+      - als eerst ga je een terminal openen. dit kan via vscode of gewoon een terminal via de pc zelf.
+      - navigeer naar de folder waar je docker compose file in zit. (via de terminal kan dat via cd FOLDER_NAME).
+      - Dan ga je de file runnen met een commando van Docker. `docker-compose up`.
 
 
 
