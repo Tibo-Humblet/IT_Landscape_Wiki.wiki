@@ -15,27 +15,8 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
       - Noem deze file '**docker-compose.yml**'.
       - In de file komt de code voor het aanmaken van de twee containers, (mongoDb, Mongo Express). En voor het opzetten van de database, (zoals te login gegevens en de versie van mongo, ook op welke ports het gaat kunnen op je localhost, etc).
 
-   3. Gegevens voor in de com0pse file.
-       version: '3.8'
-
-services:
-  mongo:
-    image: 'mongo:latest'
-    ports:
-      - 27018:27017
-    volumes:
-      - my-data:/var/lib/mongodb/data
-
-  mongo-express:
-    image: 'mongo-express:latest'
-    ports:
-      - 8082:8081
-    environment:
-      ME_CONFIG_BASICAUTH_USERNAME: username
-      ME_CONFIG_BASICAUTH_PASSWORD: password
-
-volumes:
-  my-data:
+   3. Gegevens voor in de comopse file.
+       jkl
 
 
 
