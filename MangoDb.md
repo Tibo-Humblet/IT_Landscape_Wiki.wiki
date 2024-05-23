@@ -4,7 +4,7 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
 
 # 2. Hoe start je een MongoDb database in Docker.
 
-   - **Tip!** Voor het opzetten/beheren van de database kan het handig zijn voor ook gebruik te maken van . Dit maakt het meer user friendly voor de database te managen.
+   - **Tip!** Voor het opzetten/beheren van de database kan het handig zijn voor ook gebruik te maken van [Mongo-express](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/wiki/Mongo%E2%80%90express). Dit maakt het meer user friendly voor de database te managen.
 
    1. Folder aanmaken:
       - Maak een nieuwe folder aan. Geef de folder een naam naar keuze.
