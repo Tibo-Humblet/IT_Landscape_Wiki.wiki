@@ -20,12 +20,27 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
       ![Screenshot 2024-05-23 220558](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/960e3221-6870-4231-ac95-414cfa0c3956)
 
       - Wat is Wat
-         - version: De naam zegt het zelf de versie.
+         - version: De naam zegt het zelf de versie van docker-compose.
          - SERVECES: Hier in komt alle data terecht die je nodig heb voor de containers te maken.
          - MONGO: Hier in komt de info voor de Mongodb container.
          - IMAGE: De naam van de image en de versie die je wilt pullen.
          - ports: De port waarop de database gaat runnen.
-         - 
+         - Volumes: De plaats waar je de data gaat opslaan van je Mongo container.
+         - MONGO-express: Hier komt de info voor de express container.
+         - IMAGE: De naam van de image en de versie die je wilt pullen.
+         - ports: De port waarop het gaat runnen.
+         - ENVIORMENT: Hier komt de data die je nodig hebt voor in dit geval in te loggen tot je database.
+         - ME_CONFIG_BASICAUTH_USERNAME: De username die je wilt instellen voor in te loggen tot je database.
+         - ME_CONFIG_BASICAUTH_PASSWORD: Het passwoord die je wilt gebruiken voor in te loggen.
+
+      - De Docker compose file runnen.
+         - De volgende stap is de file runnen. 
+         - als eerst ga je een terminal openen. dit kan via vscode of gewoon een terminal via de pc zelf.
+         - navigeer naar de folder waar je docker compose file in zit. (via de terminal kan dat via cd FOLDER_NAME).
+         - Dan ga je de file runnen met een commando van Docker. `docker-compose up`.
+
+
+
 
 
 
