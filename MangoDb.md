@@ -12,4 +12,5 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
 
    2. Aanmaken Docker compose file.
       - Maak een nieuw file aan in de folder. 
-      - Noem deze file '**docker-compose.yml**'
+      - Noem deze file '**docker-compose.yml**'.
+      - In de file komt de code voor het aanmaken van de twee containers, (mongoDb, Mongo Express). En voor het opzetten van de database, (zoals te login gegevens en de versie van mongo, ook op welke ports het gaat kunnen op je localhost, etc).
