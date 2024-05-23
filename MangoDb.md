@@ -19,6 +19,8 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
 
       ![Screenshot 2024-05-23 220558](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/960e3221-6870-4231-ac95-414cfa0c3956)
 
+      - Wat is Wat
+
 
 
 
