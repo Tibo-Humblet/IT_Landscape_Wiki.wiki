@@ -42,7 +42,15 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
       - Als er toch fouten zijn, en kan je het niet kunnen. Kijk dan goed alles na in de file. Ook kijken of alle spaties goed zijn. want dit kan ook voor problemen zorgen. 
       - Als je dan in de Docker app gaat kijken ga je zien dat je 2 containers aan het runnen zijn. Ook als je bij volumes gaat kijken ga je zien dat er een volume is aangemaakt voor MongoDb. Waar al je data word opgeslaan.
 
-   5. De database beheren.
+# 3. Database beheren.
+
+Doordat we ook Mongo express gebruiken kan je gemakkelijk je database beheren via een interface. Dit doe je zo:
+
+   - Open je favorite browser. 
+   - Ga naar http://localhost:8082/ (de poort hangt af van welke poort je hebt gekozen/ geschreven hebt in je compose file).
+   - Er opend een promt waar je de inlog gegevens gaat moeten ingeven. 
+   - in mijn geval is dit: (username, password).
+   - Hier kun je je database dan volledig beheren.
 
 
 
