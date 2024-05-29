@@ -86,11 +86,23 @@ Als alles correct is ingevuld gaat joomla alles installeren en dan krijg je het 
 # 4. Website bouwen
 
 Voor aan je website te beginnen zorg je eerst dat je Docker containers runnen. Daarna kan je navigeren naar je localhost. zorg dat je naar de juiste port gaat. 
-Nu kom je terecht op je 'Home' pagina van je Joomla website. Voor je website te beheren en aan te passen, Moet je in je url naar localhost/administration gaan. Dan ga je normaal een inlog scherm krijgen van Joomla. Als je eenmaal aangemeld bent. dan kan je avontuur beginnen. 
-Joomla kan op het eerste zicht er ingewikkeld uitzien. je heb namelijk heel wat verschillende knoppen staat. 
+Nu kom je terecht op je 'Home' pagina van je Joomla website. Voor je website te beheren en aan te passen, Moet je in je url naar localhost/administration gaan. Dan ga je normaal een inlog scherm krijgen van Joomla. Als je eenmaal aangemeld bent kan je avontuur beginnen. 
+! voor trug te gaan naar de website zelf klik je gewoon rechts boven op de naar van jouw website.
 
 **Home Dashboard Joomla**
 
 ![Screenshot 2024-05-29 214313](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/caa3a944-e3e9-4098-9e0f-40c33fd76b39)
 
+Er staan dus veel knopjes maar de knoppen dat we het vaakst gaan gebruiken staan mooi opgelijst aan de rechterkant van het scherm. Onder de titel Joomla! zie je het menu staan. hiermee ga je de website customizen. 
 
+** Joomla Menu**
+
+![Screenshot 2024-05-29 215222](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/9d1eea28-3565-4994-98a4-53c6d36383e5)
+
+In het menu zie je dus verschillende zaken staan maar waarvoor dienen ze.
+
+   1. **Home dashboard**
+      - Hiermee ga je terug naar de start pagina (waar je je nu bevind).
+
+   2. **content**
+      - 
