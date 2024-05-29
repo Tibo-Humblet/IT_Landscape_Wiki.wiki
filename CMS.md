@@ -83,7 +83,7 @@ Start je joomla en mysql container op in docker en ga naar je localhost. Als POR
 Als alles correct is ingevuld gaat joomla alles installeren en dan krijg je het start scherm. Voor je website te openen of te beheren.
 
 
-# 4. Website bouwen
+# 4. Joomla Interface
 
 Voor aan je website te beginnen zorg je eerst dat je Docker containers runnen. Daarna kan je navigeren naar je localhost. zorg dat je naar de juiste port gaat. 
 Nu kom je terecht op je 'Home' pagina van je Joomla website. Voor je website te beheren en aan te passen, Moet je in je url naar localhost/administration gaan. Dan ga je normaal een inlog scherm krijgen van Joomla. Als je eenmaal aangemeld bent kan je avontuur beginnen. 
@@ -124,3 +124,13 @@ In het menu zie je dus verschillende zaken staan maar waarvoor dienen ze.
    - extenties 
    - Plugins
    - ETC
+7. **Help**
+   - Dit kan je raadplegen bij problemen
+   - of voor info te krijgen gewoon
+
+# 5. Website bouwen.
+
+Ik neem je hier mee hoe ik mijn website heb gemaakt. Je kan bij deze stappen ook zelf zaken naar jouw keuze aanpassen. Maar ik zal je meenemen hoe je een basic, simpel persoonlijk pagina bouwt. 
+
+In Joomla start je met een website die gebruikt maakt van een standaard template(cassatopia). Dit is de default van Jommla maar dit kun je aanpassen naar andere templates via Het systeem menu Via daar kan je naar templates gaan en andere downloaden/kopen. maar voor het simpel te houden ga ik gewoon de default gebruiken, dit is al meer als genoeg voor Joomla te leren. 
+
