@@ -83,3 +83,12 @@ Start je joomla en mysql container op in docker en ga naar je localhost. Als POR
 Als alles correct is ingevuld gaat joomla alles installeren en dan krijg je het start scherm. Voor je website te openen of te beheren.
 
 
+# 4. Website bouwen
+
+Voor aan je website te beginnen zorg je eerst dat je Docker containers runnen. Daarna kan je navigeren naar je localhost. zorg dat je naar de juiste port gaat. 
+Nu kom je terecht op je 'Home' pagina van je Joomla website. Voor je website te beheren en aan te passen, Moet je in je url naar localhost/administration gaan. Dan ga je normaal een inlog scherm krijgen van Joomla. Als je eenmaal aangemeld bent. dan kan je avontuur beginnen. 
+Joomla kan op het eerste zicht er ingewikkeld uitzien. je heb namelijk heel wat verschillende knoppen staat. 
+
+![Screenshot 2024-05-29 214313](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/caa3a944-e3e9-4098-9e0f-40c33fd76b39)
+
+
