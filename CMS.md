@@ -101,8 +101,26 @@ Er staan dus veel knopjes maar de knoppen dat we het vaakst gaan gebruiken staan
 
 In het menu zie je dus verschillende zaken staan maar waarvoor dienen ze.
 
-   1. **Home dashboard**
-      - Hiermee ga je terug naar de start pagina (waar je je nu bevind).
-
-   2. **content**
-      - 
+1. **Home dashboard**
+   - Hiermee ga je terug naar de start pagina (waar je je nu bevind).
+2. **content**
+   - Hier staan De verschillende content types dat je kunt hebben/maken op je pagina. 
+   - Je kan er ook zelf nieuwe maken.
+   - in de content staan ook de modules. hiermee kun je dan zelf modules aanmaken, waaronder dus ook nieuwe content types.
+3. **Menus**
+   - Hier vind je de pagina's terug die ja aangemaakt heb. 
+   - menus worden eigenlijk dus gezien als de verschillende pagina's
+4. **Componets**
+   - Dit zijn eigenlijk de extensies van joomla. deze kun je gebruiken voor allerlei zaken, bv het maken van banners.
+   - Je kan er altijd nieuwe bijmaken, bij installeren. 
+5. **Users**
+   - Hier kan je alles regelen van rollen tot nieuwe users aanmaken tot de toegang van gebruikers en meer.
+6. **Systeem**
+   - Hier kan je van alles terug vinden. 
+   - Je taal aanpassen
+   - installaties beheren
+   - Templates beheren installeren
+   - cash settings van de site
+   - extenties 
+   - Plugins
+   - ETC
