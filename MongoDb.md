@@ -3,8 +3,18 @@
 MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zijn flexibiliteit, schaalbaarheid en prestaties. Het slaat gegevens op in een JSON-achtig formaat (BSON), vereist geen vooraf gedefinieerd schema. Het is populair onder ontwikkelaars vanwege zijn gebruiksvriendelijkheid en brede toepassingsmogelijkheden zoals:
 
    - Bij CMS Systemen (content manegement systems)
+
       - MongoDB's flexibele schema maakt het eenvoudig om verschillende soorten content te beheren, zoals artikelen, blogs, video's en afbeeldingen.
         Voorbeelden: WordPress, Drupal. 
+   
+   - Gaming
+
+      - Games genereren vaak enorme hoeveelheden gebruikersgegevens, scoreborden, en in-game transacties die flexibel en schaalbaar moeten worden 
+        beheerd. Voorbeelden: Multiplayer online games, mobiele games.
+
+   - Financiele Diensten
+      - Voor financiële transacties en klantgegevens biedt MongoDB een robuuste en flexibele oplossing die schaalbaar is om grote volumes aan gegevens te 
+        verwerken. Voorbeelden: Banken, verzekeringsmaatschappijen.
 
 # 2. Hoe start je een MongoDb database in Docker.
 
