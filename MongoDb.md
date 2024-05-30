@@ -71,6 +71,7 @@ Voor je database te bekijken en te beheren, Voor nieuwe data in te zetten of te 
 
 ![Screenshot 2024-05-30 155710](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/2de8e528-944d-4d4b-9027-31218105ea01)
 
+![Screenshot 2024-05-30 160323](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/13795a6c-06e0-4558-8b49-3e2a06bf3ee0)
 
 
 
