@@ -16,6 +16,19 @@ MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zij
       - Voor financiële transacties en klantgegevens biedt MongoDB een robuuste en flexibele oplossing die schaalbaar is om grote volumes aan gegevens te 
         verwerken. Voorbeelden: Banken, verzekeringsmaatschappijen.
 
+Zoals eerder gezegd de database werkt met NoSQL. Maar wat is dat precies. NoSQL (Not Only SQL) verwijst naar een breed scala aan databasesystemen die ontworpen zijn om verschillende soorten gegevensmodellen te ondersteunen en niet beperkt zijn tot de traditionele relationele database (SQL) aanpak. NoSQL-databases zijn een waardevolle tool voor specifieke gebruiksscenario's waar traditionele relationele databases mogelijk niet de beste optie zijn, vooral als het gaat om schaalbaarheid en het omgaan met verschillende gegevensstructuren.
+
+   - Voordelen 
+      - Flexibiliteit: Geschikt voor ongestructureerde en semi-gestructureerde gegevens.
+      - Schaalbaarheid: Eenvoudig schaalbaar over meerdere servers.
+      - Prestaties: Optimaal voor hoge lees- en schrijfsnelheden.
+      - Gevarieerd Gebruik: Geschikt voor verschillende toepassingen zoals big data, real-time web apps, en meer.
+
+   - Nadelen
+      - Complexiteit: Kan ingewikkelder zijn om te beheren en af te stemmen dan traditionele relationele databases.
+      - Consistentiemodellen: Vaak minder strikt in gegevensconsistentie, wat problemen kan veroorzaken in toepassingen die sterke consistentie vereisen.
+      - Beperkte ondersteuning voor transacties: Niet alle NoSQL-databases ondersteunen complexe transacties zoals relationele databases.
+
 # 2. Hoe start je een MongoDb database in Docker.
 
    - **Tip!** Voor het opzetten/beheren van de database kan het handig zijn voor ook gebruik te maken van [Mongo-express](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/wiki/Mongo%E2%80%90express). Dit maakt het meer user friendly voor de database te managen.
