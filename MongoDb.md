@@ -29,6 +29,8 @@ Zoals eerder gezegd de database werkt met NoSQL. Maar wat is dat precies. NoSQL 
       - Consistentiemodellen: Vaak minder strikt in gegevensconsistentie, wat problemen kan veroorzaken in toepassingen die sterke consistentie vereisen.
       - Beperkte ondersteuning voor transacties: Niet alle NoSQL-databases ondersteunen complexe transacties zoals relationele databases.
 
+Als je de geschiedenis wilt weten van mongoDb hoe wanner waarom en wie het gemaakt heeft dan kan je dat ____ terugvinden 
+
 # 2. Hoe start je een MongoDb database in Docker.
 
    - **Tip!** Voor het opzetten/beheren van de database kan het handig zijn voor ook gebruik te maken van [Mongo-express](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/wiki/Mongo%E2%80%90express). Dit maakt het meer user friendly voor de database te managen.
