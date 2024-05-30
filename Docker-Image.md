@@ -25,29 +25,29 @@ Stel dat je een eenvoudige webapplicatie hebt geschreven in Python met Flask. Je
 
 dockerfile
 Code kopiëren
-Gebruik een officiële Python runtime als basisimage
-FROM python:3.8-slim
+`Gebruik een officiële Python runtime als basisimage`
+`FROM python:3.8-slim`
 
-Stel de werkdirectory in in de container
-WORKDIR /app
+`Stel de werkdirectory in in de container`
+`WORKDIR /app`
 
-Kopieer de vereistenbestand naar de werkdirectory
-COPY requirements.txt ./
+`Kopieer de vereistenbestand naar de werkdirectory`
+`COPY requirements.txt ./`
 
-Installeer de Python afhankelijkheden
-RUN pip install --no-cache-dir -r requirements.txt
+`Installeer de Python afhankelijkheden`
+`RUN pip install --no-cache-dir -r requirements.txt`
 
-Kopieer de rest van de applicatiecode naar de werkdirectory
-COPY . .
+`Kopieer de rest van de applicatiecode naar de werkdirectory`
+`COPY . .`
 
-Geef aan welke poort de container luistert
-EXPOSE 5000
+`Geef aan welke poort de container luistert`
+`EXPOSE 5000`
 
-Definieer de omgevingsvariabele
-ENV FLASK_ENV=production
+`Definieer de omgevingsvariabele`
+`ENV FLASK_ENV=production`
 
-Geef het commando om de applicatie te starten
-CMD ["python", "app.py"]
+`Geef het commando om de applicatie te starten`
+`CMD ["python", "app.py"]`
 Bouwen van de Docker Image
 Met de Dockerfile in dezelfde directory, kun je de Docker image bouwen met het volgende commando:
 
