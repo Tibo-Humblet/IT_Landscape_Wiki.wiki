@@ -81,6 +81,13 @@ Een collectie aanmaken is zeer simpel als je op de pagina van de database zit. (
 
 ![Screenshot 2024-05-30 161720](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/ab7abba3-7fb7-4ee6-8130-345341971d6b)
 
+# 7. Data in collectie zetten. 
+
+Voor je collectie te beheren, data er in te zetten data te verwijderen, collectie te hernoemen. Klik je ook simpelweg op de grote groene knop VIEW. Dan kom je op deze pagina terecht. 
+
+![Screenshot 2024-05-30 162544](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/a9664bcd-b0fc-4d88-83f4-cce47f122f26)
+
+
 
 
 
