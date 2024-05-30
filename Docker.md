@@ -35,6 +35,7 @@ Docker werkt aan de hand van 3 simpele principes:
 
 1. Dockerfile
    - De file wordt gebruikt om een image te maken van je applicatie. In de file staat een reeks van instructies die er voor zorgen dat de image alle services die nodig zijn mee worden gegeven. (bv node.js, PHP, operating systeem, juiste versie van software, database, ..).
+   - [Hier](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/wiki/Docker-File) vind je een meer gedetailleerde uitleg
 
 2. Images
    - Een image is een template (blueprint) van de applicatie. De image zorgt ervoor dat alle tools aanwezig zijn om een container te maken en zorgt ervoor dat alle libraries aanwezig zijn voor dat je applicatie alles heeft om te runnen.
