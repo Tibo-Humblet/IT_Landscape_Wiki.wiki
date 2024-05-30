@@ -18,7 +18,12 @@ Docker installeren is vrij simpel volg deze simpele stappen:
    4 Volg de installatie stappen van Docker. je gaat ook een account moeten aanmaken.
    5. Als alles afgerond is kan je Docker opstarten en beginnen.
    6. Controleer ook zeker of het wel degelijk geinstalleerd is via de terminal of CMD.
-   7. Type in je terminal `docker -v`
+   7. Type in je terminal `docker -v`. Via dit commando ga je de versie controlleren van je docker. als alles goed is zo de versie tevoorschijn moeten 
+      komen. 
+   
+   
+![Screenshot 2024-05-30 211756](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/a931db3f-5497-4ed3-81e6-3940ccbb4cf0)
+
 
 # 3. Hoe werkt Docker
 
