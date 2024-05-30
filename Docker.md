@@ -6,6 +6,8 @@ waardoor het gemakkelijk is om in team aan projecten te werken. Dit kom vooral o
 Docker runt in een eigen werkomgeving die zorgt dat je alle tools die je nodig heb aanwezig zijn.
 Met de functies die Docker heeft moet je vooral niet denken dat Docker een VM (virtual machine) is. Docker gebruikt namelijk nog altijd de operating system van de host machine. Docker kan je gebruiken aan de hand van een terminal of via de desktop app.
 
+![Screenshot 2024-05-30 152720](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/70ed7603-9eca-4de3-9150-dd03765c3a40)
+
 # 2. Hoe werkt Docker
 
 Docker werkt aan de hand van 3 simpele principes: 
