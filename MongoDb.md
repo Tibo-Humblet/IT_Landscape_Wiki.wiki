@@ -1,6 +1,10 @@
 # 1. Wat is het
 
-MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zijn flexibiliteit, schaalbaarheid en prestaties. Het slaat gegevens op in een JSON-achtig formaat (BSON), vereist geen vooraf gedefinieerd schema. Het is populair onder ontwikkelaars vanwege zijn gebruiksvriendelijkheid en brede toepassingsmogelijkheden.
+MongoDB is een veelgebruikte, open-source NoSQL-database die bekend staat om zijn flexibiliteit, schaalbaarheid en prestaties. Het slaat gegevens op in een JSON-achtig formaat (BSON), vereist geen vooraf gedefinieerd schema. Het is populair onder ontwikkelaars vanwege zijn gebruiksvriendelijkheid en brede toepassingsmogelijkheden zoals:
+
+   - Bij CMS Systemen (content manegement systems)
+      - MongoDB's flexibele schema maakt het eenvoudig om verschillende soorten content te beheren, zoals artikelen, blogs, video's en afbeeldingen.
+        Voorbeelden: WordPress, Drupal. 
 
 # 2. Hoe start je een MongoDb database in Docker.
 
