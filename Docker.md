@@ -43,6 +43,7 @@ Docker werkt aan de hand van 3 simpele principes:
 
 3. Containers
    - Een container is een omgeving die gemaakt wordt waarin je applicatie kan runnen. De container is een geen virtuele machine, waardoor dat de container nog altijd je eigen host machine gebruikt, waaronder dus ook dezelfde operating system en componenten.
+   - [Hier](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/wiki/Docker-Container) vind je een gedetailleerde uitleg van containers terug
 
 Maar er is nog meer beschikbaar met Docker bv bij complexe applicaties kan het zijn dat je meerdere containers nodig hebt die samen moeten runnen. en dus moeten communiceren met elkaar. (bv als je applicatie een database nodig heeft.) één container bevat dan de applicatie en de andere een database. Maar hoe laat je dan de containers communiceren dit kan op verschillende manieren.
 
