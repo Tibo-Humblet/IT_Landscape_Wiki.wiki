@@ -65,6 +65,12 @@ Hier heb je bijvoorbeeld van een database die nieuw is aangemaakt
 
 ![Screenshot 2024-05-30 155101](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/a9641529-2a1c-4a29-b2bb-7565cb0eb811)
 
+# 5. Database bekijken/beheren.
+
+Voor je database te bekijken en te beheren, Voor nieuwe data in te zetten of te verwijderen. kan je gewoon simpel op de grote groene knop VIEW drukken. deze knop brengt jouw naar een ander scherm met alle info van de geselecteerde database.
+
+![Screenshot 2024-05-30 155710](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/2de8e528-944d-4d4b-9027-31218105ea01)
+
 
 
 
