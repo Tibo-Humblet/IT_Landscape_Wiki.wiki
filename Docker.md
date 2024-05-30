@@ -24,6 +24,10 @@ Docker installeren is vrij simpel volg deze simpele stappen:
    
 ![Screenshot 2024-05-30 211756](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/a931db3f-5497-4ed3-81e6-3940ccbb4cf0)
 
+   8. Als Dat inorde is kan je zonder problemen de docker desktop opstarten. En kan zo je dit scherm moeten krijgen.
+   
+   
+![Screenshot 2024-05-30 212412](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/3c3dcdfd-c35d-4a53-bfd0-bee2c233a7e5)
 
 # 3. Hoe werkt Docker
 
