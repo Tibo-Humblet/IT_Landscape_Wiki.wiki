@@ -76,28 +76,28 @@ Hier is een voorbeeld van een volledige Dockerfile voor een eenvoudige Python-to
 
 dockerfile
 Code kopiëren
-# Gebruik een officiële Python runtime als basisimage
+Gebruik een officiële Python runtime als basisimage
 FROM python:3.8-slim
 
-# Stel de werkdirectory in in de container
+Stel de werkdirectory in in de container
 WORKDIR /app
 
-# Kopieer de vereistenbestand naar de werkdirectory
+Kopieer de vereistenbestand naar de werkdirectory
 COPY requirements.txt ./
 
-# Installeer de Python afhankelijkheden
+Installeer de Python afhankelijkheden
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Kopieer de rest van de applicatiecode naar de werkdirectory
+Kopieer de rest van de applicatiecode naar de werkdirectory
 COPY . .
 
-# Geef aan welke poort de container luistert
+Geef aan welke poort de container luistert
 EXPOSE 5000
 
-# Definieer de omgevingsvariabele
+Definieer de omgevingsvariabele
 ENV FLASK_ENV=production
 
-# Geef het commando om de applicatie te starten
+Geef het commando om de applicatie te starten
 CMD ["python", "app.py"]
 Hoe gebruik je een Dockerfile?
 Maak een Dockerfile: Maak een bestand met de naam Dockerfile en plaats de bovenstaande instructies erin.
