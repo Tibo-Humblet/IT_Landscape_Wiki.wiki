@@ -52,6 +52,13 @@ Doordat we ook Mongo express gebruiken kan je gemakkelijk je database beheren vi
    - in mijn geval is dit: (username, password).
    - Hier kun je je database dan volledig beheren.
 
+# 4. Nieuwe database aanmaken
+
+Door de goede interface is het eigenlijk zeer gemakkelijk om een nieuwe database aan te maken. Je vult simpelweg gewoon de naam in van je nieuwe database en drukt op create. Daarna verschijnt de database mooi bovenaan de andere databases. 
+
+![Screenshot 2024-05-30 154537](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/66ae9b36-5bcd-4f49-8795-af1543275cf7)
+
+
 
 
 
