@@ -8,7 +8,19 @@ Met de functies die Docker heeft moet je vooral niet denken dat Docker een VM (v
 
 ![Screenshot 2024-05-30 152720](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/70ed7603-9eca-4de3-9150-dd03765c3a40)
 
-# 2. Hoe werkt Docker
+# 2. Docker installatie
+
+Docker installeren is vrij simpel volg deze simpele stappen:
+
+   1. Ga naar de Docker website. ([Docker install](https://docs.docker.com/engine/install/))
+   2. Download de juiste versie voor jouw operating systeem.
+   3. Installeer nu het gedownloade file. 
+   4 Volg de installatie stappen van Docker. je gaat ook een account moeten aanmaken.
+   5. Als alles afgerond is kan je Docker opstarten en beginnen.
+   6. Controleer ook zeker of het wel degelijk geinstalleerd is via de terminal of CMD.
+   7. Type in je terminal `docker -v`
+
+# 3. Hoe werkt Docker
 
 Docker werkt aan de hand van 3 simpele principes: 
 
@@ -37,7 +49,7 @@ Nu we onze containers kunnen connecteren en onze applicatie kunt. Moeten we ook 
 Nu dat je weet hoe Docker werkt zo het ook handig kunnen zijn voor je applicaties te delen met anderen. Hiervoor heeft Docker ook een oplossing.
 Namelijk Docker Hub. Hiermee kun je je Images publiceren dat ze voor elke gebruiker beschikbaar zijn. En via de containers is het dan heel gemakkelijk voor anderen voor de applicatie te runnen.
 
-# 3. Docker Commands
+# 4. Docker Commands
 
 Met Docker kan je alles doen via commandos hier zijn al heel wat die je zeker gaat moeten gebruiken. maar als je zeker wilt zijn dat alles goed gaat en alles wat je aan het typen bent en uitvoeren bent gewerkt heeft. Is er altijd de Docker Desktop. in de applicatie kan je al jouw images en containers zien, starten, stoppen, volumes maken en netwerken maken. hier zijn alvast wat commandos opgelijst.
 
