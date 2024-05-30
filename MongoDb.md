@@ -61,6 +61,11 @@ Door de goede interface is het eigenlijk zeer gemakkelijk om een nieuwe database
 
 ![Screenshot 2024-05-30 154537](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/66ae9b36-5bcd-4f49-8795-af1543275cf7)
 
+Hier heb je bijvoorbeeld van een database die nieuw is aangemaakt
+
+![Screenshot 2024-05-30 155101](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/a9641529-2a1c-4a29-b2bb-7565cb0eb811)
+
+
 
 
 
