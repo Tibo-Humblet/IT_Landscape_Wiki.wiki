@@ -73,6 +73,14 @@ Voor je database te bekijken en te beheren, Voor nieuwe data in te zetten of te 
 
 ![Screenshot 2024-05-30 160323](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/13795a6c-06e0-4558-8b49-3e2a06bf3ee0)
 
+# 6. Collecties
+
+Een database werkt het meest van de tijd met tabellen waar je data inzet. Bij MongoDb is dit ook net het zelfde alleen zijn het geen tabellen maar noemen ze collecties. in deze collecties kan je data in opslaan.
+
+Een collectie aanmaken is zeer simpel als je op de pagina van de database zit. (Foto van pagina staat in "Database bekijken"). Kan je recht bovenaan een nieuwe collectie naam schrijven. En daarna op create klikken. 
+
+![Screenshot 2024-05-30 161720](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/ab7abba3-7fb7-4ee6-8130-345341971d6b)
+
 
 
 
