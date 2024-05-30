@@ -130,7 +130,7 @@ In het menu zie je dus verschillende zaken staan maar waarvoor dienen ze.
 
 # 5. Website bouwen.
 
-Ik neem je hier mee hoe ik mijn website heb gemaakt. Je kan bij deze stappen ook zelf zaken naar jouw keuze aanpassen. Maar ik zal je meenemen hoe je een basic, simpel persoonlijk pagina bouwt. 
-
 In Joomla start je met een website die gebruikt maakt van een standaard template(cassatopia). Dit is de default van Jommla maar dit kun je aanpassen naar andere templates via Het systeem menu Via daar kan je naar templates gaan en andere downloaden/kopen. maar voor het simpel te houden ga ik gewoon de default gebruiken, dit is al meer als genoeg voor Joomla te leren. 
+
+
 
