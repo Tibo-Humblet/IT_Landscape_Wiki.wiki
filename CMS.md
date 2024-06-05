@@ -150,7 +150,48 @@ In Joomla start je met een website die gebruikt maakt van een standaard template
    - Voor Een artickel of blog of etc op de pagina te zetten. Druk je met menu-item type op select en hier kan je kizen tussen een lijst van zaken.
 
 ![Screenshot 2024-06-05 203839](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/bf80a2bd-277f-401b-a7ac-f27ea8904a77)
+
 ![Screenshot 2024-06-05 204001](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/54b1df95-862b-4464-8459-f268747a5c92)
+
+   - Voor een simpele pagina te maken kies je dan gewoon voor een single artickel. en dan krijg je een text editor waar je content kunt in schrijven voor op die pagina. 
+
+![Screenshot 2024-05-23 161604](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/e0a63243-70d0-485a-8145-9a7e3c7a3945)
+
+   - klik dan gewoon overal op save en bekijk je pagina of alles er mooi opstaat. 
+
+2. css op de pagina aanpassen.
+
+Joomla werkt dus met templates je kan er vinden op internet en kopen of gratis verkrijgen. Of je kan ook custom templates maken. maar voor nu ga ik gewoon de css aanpassen op de defaut template van Joomla. Voor dit te doen gaan we de css van de template overschrijven met onze eigen CSS. Dit doe je door een nieuwe CSS aan te maken in de template folder. in de file kan je dan je eigen css schrijven. Voor de Class namen te vinden voor aanpassingen te doen op de pagina kun je gewoon via de browser inpector vinden. 
+
+3. De css file aanmaken.
+
+Klik lang de zijkant in de menu op Systeem. dan krijg je deze pagina te zien.
+
+![Screenshot 2024-06-05 211012](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/7a1b69c4-a2c8-4758-a725-ad4a47173871)
+
+Klik dan onder Templates op Site teplates. 
+
+![Screenshot 2024-06-05 210954](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/fdc3f24b-2664-46fc-b66a-d9c5e209fb15)
+
+Als je op de pagina bent kan je op de default template klikken. Hier onder zie je welke. 
+
+![Screenshot 2024-06-05 211423](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/0b7aa588-609e-47ed-b19a-296ee1820333)
+
+Hier op deze pagina kan je files toevoegen aan de templates wij gaan een css file toevoegen. Klik bovenaan op New File. 
+
+![Screenshot 2024-06-05 211441](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/e009aab8-d79f-4044-858d-2a917250755a)
+
+Als je op niew file het geklikt komt er een promp voor een file toe te voegen kies een file name. En dan als file type kies je CSS. Druk dan op create. 
+
+![Screenshot 2024-06-05 211512](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/12866d69-96df-4075-9d4a-597acc3a11d5)
+
+Dan kan je de file terug vinden aan de linkerkant van het scherm en als je de css file opendoed krijg je een editor en hier kan je je eigen css voor de template toevoegen. 
+
+![Screenshot 2024-06-05 211525](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/26ec5b29-6a4d-4612-b3d0-bff17dc852e9)
+
+![Screenshot 2024-06-05 211536](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/bc2279a9-310d-4f68-94f9-1c1caa2d20b7)
+
+
 
 
 
