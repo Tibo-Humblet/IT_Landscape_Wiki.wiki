@@ -191,6 +191,11 @@ Dan kan je de file terug vinden aan de linkerkant van het scherm en als je de cs
 
 ![Screenshot 2024-06-05 211536](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/bc2279a9-310d-4f68-94f9-1c1caa2d20b7)
 
+Voor De class namen te krijgen van de elementen ga je op je website in de Dev inspect. en daar kan je de namen terug vinden. 
+
+![Screenshot 2024-06-05 213731](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/ec215d0d-a6b4-494f-a02c-169c449f8229)
+
+
 
 
 
