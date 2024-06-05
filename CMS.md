@@ -143,6 +143,16 @@ In Joomla start je met een website die gebruikt maakt van een standaard template
 
 ![Screenshot 2024-06-05 201104](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/aa9032ed-3d6d-46f4-996e-bca74de73b70)
 
+   - Daarna kom je terecht op deze pagina hier kan je de pagina creeren opties aanpassen van de pagina Je kan instellen wie de pagina kan zien wie de pagina mag aanpassen etc. 
+
+![Screenshot 2024-06-05 203117](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/ef2bed50-8f23-446e-8255-6f1f4b8409a8)
+
+   - Voor Een artickel of blog of etc op de pagina te zetten. Druk je met menu-item type op select en hier kan je kizen tussen een lijst van zaken.
+
+![Screenshot 2024-06-05 203839](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/bf80a2bd-277f-401b-a7ac-f27ea8904a77)
+![Screenshot 2024-06-05 204001](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/54b1df95-862b-4464-8459-f268747a5c92)
+
+
 
 
 
