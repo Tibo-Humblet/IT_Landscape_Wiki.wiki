@@ -135,5 +135,14 @@ In het menu zie je dus verschillende zaken staan maar waarvoor dienen ze.
 
 In Joomla start je met een website die gebruikt maakt van een standaard template(cassatopia). Dit is de default van Jommla maar dit kun je aanpassen naar andere templates via Het systeem menu Via daar kan je naar templates gaan en andere downloaden/kopen. maar voor het simpel te houden ga ik gewoon de default gebruiken, dit is al meer als genoeg voor Joomla te leren. 
 
+1. Een Nieuwe pagina toevoegen/maken
+
+   - Ga links van je scherm naar de menus pagina. 
+   - Je klikt dan op main menu tab.
+   - Dan staat er bovenaan een groene knop 'new' hiermee voeg je een pagina toe.
+
+![Screenshot 2024-06-05 201104](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/aa9032ed-3d6d-46f4-996e-bca74de73b70)
+
+
 
 
