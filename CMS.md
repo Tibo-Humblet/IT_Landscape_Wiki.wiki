@@ -195,6 +195,18 @@ Voor De class namen te krijgen van de elementen ga je op je website in de Dev in
 
 ![Screenshot 2024-06-05 213731](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/ec215d0d-a6b4-494f-a02c-169c449f8229)
 
+# 6. Hoe Mijn pagina er uit ziet.
+
+![Screenshot 2024-06-06 150829](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/fb856052-79e5-45ff-aa6d-8e7e255e9baa)
+
+![Screenshot 2024-06-06 150846](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/44367235-5574-4158-bd08-01f47ff8b739)
+
+![Screenshot 2024-06-06 150906](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/a78da5d5-38d5-45d9-af41-2bb7869f7f75)
+
+![Screenshot 2024-06-06 150935](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/5662aa63-2129-4ebf-bc24-4d51847165b3)
+
+
+
 
 
 
