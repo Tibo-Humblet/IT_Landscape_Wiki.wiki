@@ -209,6 +209,8 @@ Voor De class namen te krijgen van de elementen ga je op je website in de Dev in
 
 # 6. Hoe Mijn pagina er uit ziet.
 
+De pagina is vrij basic maar alle info die nodig is staat er in en alles functioneerd ook. Voor een veel mooiere en ingewikkeldere website te maken ga je eigenlijk veel zaken moeten doen in joomla maar dit is de basic versie van een cv pagina en al een goeie opdracht voor de CMS te leren gebruiken.
+
 ![Screenshot 2024-06-06 150829](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/fb856052-79e5-45ff-aa6d-8e7e255e9baa)
 
 ![Screenshot 2024-06-06 150846](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/44367235-5574-4158-bd08-01f47ff8b739)
