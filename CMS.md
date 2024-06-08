@@ -5,6 +5,18 @@ Joomla wordt gebruikt in bekende wesites zoals ebay en denk ook zelf door wat we
 
 ![Screenshot 2024-05-30 162756](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/616fa47d-6243-4e83-844b-ecde87b8e72f)
 
+Maar wat is een CMS eigenlijk? 
+
+Een CMS, of Content Management System, is een softwaretoepassing die wordt gebruikt om digitale inhoud te maken, te beheren en te bewerken. Het maakt het voor gebruikers mogelijk om zonder diepgaande technische kennis websites te bouwen en te onderhouden. Hier zijn enkele kernaspecten van een CMS:
+
+Gebruiksvriendelijkheid: CMS'en zijn ontworpen om intuïtief te zijn, zodat ook mensen zonder programmeerkennis eenvoudig content kunnen toevoegen en aanpassen.
+
+Templates en Thema's: De meeste CMS'en bieden een verscheidenheid aan kant-en-klare templates en thema's, zodat gebruikers snel een professionele uitstraling aan hun website kunnen geven zonder zelf designwerk te hoeven doen.
+
+Contentbeheer: Een CMS maakt het eenvoudig om verschillende soorten content (zoals tekst, afbeeldingen, video's) te organiseren en te beheren. Dit kan vaak door middel van een grafische interface die lijkt op een tekstverwerker.
+
+Plug-ins en Extensies: CMS'en bieden vaak uitbreidbare functionaliteit via plug-ins of extensies. Dit kunnen extra functies zijn zoals SEO-tools, e-commerce mogelijkheden, contactformulieren, etc.
+
 
 # 2. Opstarten Joomla in Docker
 
