@@ -116,7 +116,30 @@ Voor je collectie te beheren, data er in te zetten data te verwijderen, collecti
 
 ![Screenshot 2024-05-30 162544](https://github.com/Tibo-Humblet/IT_Landscape_Wiki/assets/161525601/a9664bcd-b0fc-4d88-83f4-cce47f122f26)
 
+# 8. Back-up
 
+Het maken van een back-up van een MongoDB-database is essentieel voor de veiligheid van gegevens en het herstellen van gegevens in geval van nood. Hier is een algemene handleiding over hoe je een back-up kunt maken:
+
+   1. Gebruik mongodump: MongoDB biedt een tool genaamd mongodump waarmee je binaire exports kunt maken van de inhoud van een database. Je kunt het 
+      uitvoeren vanaf de commandoregel. Bijvoorbeeld:
+      `mongodump --host jouw_host --port jouw_poort --username jouw_gebruikersnaam --password jouw_wachtwoord --out /pad/naar/back-up/directory`
+
+   2. Overweeg opties: Je kunt verschillende opties opgeven met mongodump, zoals --gzip om de uitvoer te comprimeren, --authenticationDatabase om de 
+      authenticatiedatabase te specificeren, en meer. Raadpleeg de MongoDB-documentatie voor gedetailleerde opties.
+
+   3. Back-up frequentie: Beslis over de frequentie van je back-ups op basis van de volatiliteit en het belang van je gegevens. Je kunt ervoor kiezen om 
+      regelmatig back-ups te plannen, zoals dagelijks of wekelijks.
+
+   4. Opslagoverwegingen: Zorg ervoor dat je voldoende opslagruimte hebt voor je back-ups. Je wilt misschien ook offsite back-ups overwegen voor 
+      rampherstel.
+
+   5. Automatiseer back-ups: Automatiseer het back-upproces met behulp van cron jobs (op Linux) of Taakplanner (op Windows) om consistentie en 
+      betrouwbaarheid te waarborgen.
+
+   6. Test back-ups: Test je back-ups periodiek door ze te herstellen om te controleren of ze geldig zijn en kunnen worden gebruikt voor herstel indien 
+      nodig.
+
+   7. Monitoring: Houd je back-upproces in de gaten om ervoor te zorgen dat het soepel verloopt en dat back-ups succesvol worden gemaakt.
 
 
 
